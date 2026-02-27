@@ -1,0 +1,24 @@
+[2026-02-27 11:44:05] Iniciando las pruebas con JUnit...
+
+[2026-02-27 11:44:05] =========================================
+[2026-02-27 11:44:05] Probando con el usuario: standard_user
+[2026-02-27 11:44:21] Se le dio clic a 4 artículos.
+[2026-02-27 11:44:21] El carrito dice que tiene: 4 artículos.
+[2026-02-27 11:44:21] ¡Prueba pasada con éxito!
+[2026-02-27 11:44:21] =========================================
+[2026-02-27 11:44:21] Probando con el usuario: locked_out_user
+[2026-02-27 11:44:21] No entró. Motivo: Epic sadface: Sorry, this user has been locked out.
+[2026-02-27 11:44:21] =========================================
+[2026-02-27 11:44:21] Probando con el usuario: problem_user
+[2026-02-27 11:44:33] Tronó algo con este usuario.
+[2026-02-27 11:44:33] =========================================
+[2026-02-27 11:44:33] Probando con el usuario: performance_glitch_user
+[2026-02-27 11:44:49] Tronó algo con este usuario.
+[2026-02-27 11:44:49] =========================================
+[2026-02-27 11:44:49] Probando con el usuario: error_user
+[2026-02-27 11:45:10] Tronó algo con este usuario.
+[2026-02-27 11:45:10] =========================================
+[2026-02-27 11:45:10] Probando con el usuario: visual_user
+[2026-02-27 11:45:30] Tronó algo con este usuario.
+[2026-02-27 11:45:30] =========================================
+[2026-02-27 11:45:30] Cerrando el navegador desde JUnit...
